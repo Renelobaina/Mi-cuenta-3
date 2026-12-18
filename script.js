@@ -27,7 +27,12 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
       }
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
-  revealItems.forEach(item => observer.observe(item));
+  revealItems.forEach((item, index) => {
+    if (item.classList.contains('feature-card')) {
+      item.style.transitionDelay = `${(index % 3) * 90}ms`;
+    }
+    observer.observe(item);
+  });
 } else {
   revealItems.forEach(item => item.classList.add('is-visible'));
 }
