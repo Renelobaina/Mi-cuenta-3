@@ -384,3 +384,47 @@ body{background:#e9eeeb}
   .features-section:after{background:linear-gradient(145deg,rgba(8,16,31,.9),rgba(13,27,47,.83))}
   .access-inner .button{margin:5px 7px 5px 0}
 }
+
+
+/* IDENTIDAD VISUAL: comercio latinoamericano, alimentos y vida cotidiana */
+.hero-photo:after{
+  background:linear-gradient(90deg,rgba(16,24,45,.82) 0%,rgba(16,24,45,.48) 24%,rgba(16,24,45,.08) 58%,rgba(16,24,45,.03) 100%),
+  linear-gradient(0deg,rgba(16,24,45,.16),transparent 42%);
+}
+.hero-photo img{filter:saturate(1.14) contrast(1.04) brightness(1.02);object-position:50% 44%}
+.intro-strip{
+  background:linear-gradient(90deg,rgba(13,24,39,.72),rgba(13,24,39,.48)),
+  url("https://images.unsplash.com/photo-1767327142313-4a5f0f13ec9b?auto=format&fit=crop&w=1800&q=88") center 48%/cover;
+}
+.features-section:before{
+  background:url("https://images.unsplash.com/photo-1732798068339-4a686b74589f?auto=format&fit=crop&w=2200&q=88") center 48%/cover fixed;
+  filter:brightness(.58) saturate(1.18) contrast(1.04);
+}
+.features-section:after{
+  background:linear-gradient(115deg,rgba(8,16,31,.78),rgba(13,27,47,.63) 52%,rgba(8,20,35,.76)),
+  radial-gradient(circle at 78% 18%,rgba(8,127,104,.12),transparent 38%);
+}
+.context-section{
+  background-image:linear-gradient(100deg,rgba(10,19,36,.82),rgba(10,19,36,.66)),
+  url("https://images.unsplash.com/photo-1772397162323-d46ce4eba3f9?auto=format&fit=crop&w=2000&q=88");
+  background-size:cover;background-position:center;background-attachment:fixed;
+}
+.audience-section{
+  background:linear-gradient(120deg,rgba(224,233,226,.78),rgba(242,238,226,.68)),
+  url("https://images.unsplash.com/photo-1692553445632-faca59676a4f?auto=format&fit=crop&w=2000&q=88") center/cover;
+}
+.audience-photo img{filter:saturate(1.12) contrast(1.03)}
+.audience-photo:after{background:linear-gradient(0deg,rgba(16,24,45,.46),transparent 48%),linear-gradient(90deg,rgba(16,24,45,.06),transparent)}
+.access-section{
+  background:linear-gradient(105deg,rgba(9,22,39,.78),rgba(8,73,63,.58)),
+  url("https://images.unsplash.com/photo-1722991431335-e80980874eea?auto=format&fit=crop&w=2000&q=88") center 42%/cover;
+}
+.help-section{
+  background:linear-gradient(100deg,rgba(239,244,240,.76),rgba(225,235,229,.68)),
+  url("https://images.unsplash.com/photo-1767327142313-4a5f0f13ec9b?auto=format&fit=crop&w=2000&q=88") center/cover;
+}
+@media(max-width:700px){
+  .hero-photo:after{background:linear-gradient(180deg,var(--navy) 0%,rgba(16,24,45,.42) 15%,rgba(16,24,45,.02) 48%,rgba(16,24,45,.08) 100%)}
+  .features-section:before{background-attachment:scroll}
+  .context-section{background-attachment:scroll}
+}
