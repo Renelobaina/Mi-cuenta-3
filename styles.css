@@ -221,3 +221,93 @@ body{background:#e9eeeb}
  .reveal,.feature-card:nth-child(odd).reveal,.feature-card:nth-child(even).reveal{opacity:1;transform:none}
  .benefit-item{animation:none}
 }
+
+
+/* PORTADA HERO: composición 40% texto / 60% fotografía con fusión azul */
+.hero{
+  width:100%;
+  max-width:none;
+  min-height:650px;
+  grid-template-columns:minmax(360px,40%) minmax(0,60%);
+  gap:0;
+  padding:70px max(5.2vw,32px) 86px;
+  background:var(--navy);
+  color:#fff;
+  overflow:hidden;
+}
+.hero-photo{
+  z-index:0;
+  right:0;
+  top:0;
+  width:60%;
+  height:100%;
+  border-radius:0;
+  box-shadow:none;
+  background:#27364a;
+}
+.hero-photo:after{
+  background:
+    linear-gradient(90deg,
+      var(--navy) 0%,
+      rgba(16,24,45,.98) 8%,
+      rgba(16,24,45,.84) 24%,
+      rgba(16,24,45,.48) 43%,
+      rgba(16,24,45,.08) 72%,
+      rgba(16,24,45,.12) 100%),
+    linear-gradient(0deg,rgba(16,24,45,.25),transparent 38%);
+}
+.hero-photo img{
+  filter:saturate(.9) contrast(1.04);
+  object-position:center;
+}
+.hero-copy{
+  grid-column:1;
+  max-width:500px;
+  padding:0 26px 0 0;
+  z-index:2;
+}
+.hero .eyebrow{color:#7bd3b3}
+.hero h1{color:#fff;font-size:clamp(42px,4.35vw,62px)}
+.hero h1 em{color:#8bd9bd}
+.hero-lead{color:#d0d7e2;max-width:440px}
+.hero .text-link{color:#d2d9e4}
+.hero-note{color:#b7c2d1}
+.hero .note-check{background:rgba(123,211,179,.15);color:#8bd9bd}
+.hero-visual{display:none}
+.hero .button-primary{background:var(--green)}
+.hero .scroll-cue{left:max(5.2vw,32px);color:#aab6c8}
+.hero .scroll-cue span{border-color:#66748b}
+.hero .scroll-cue span:after{background:#8bd9bd}
+@media(max-width:900px){
+  .hero{grid-template-columns:minmax(310px,42%) minmax(0,58%);padding-inline:32px}
+  .hero h1{font-size:clamp(39px,5vw,52px)}
+}
+@media(max-width:700px){
+  .hero{
+    width:100%;
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    padding:55px 22px 0;
+    gap:0;
+    background:var(--navy);
+  }
+  .hero-copy{max-width:none;padding:0 0 34px}
+  .hero h1{font-size:clamp(42px,11vw,56px)}
+  .hero-lead{font-size:15px}
+  .hero-photo{
+    position:relative;
+    width:calc(100% + 44px);
+    height:310px;
+    margin-inline:-22px;
+    right:auto;
+    top:auto;
+    border-radius:0;
+    z-index:0;
+  }
+  .hero-photo:after{
+    background:linear-gradient(180deg,var(--navy) 0%,rgba(16,24,45,.65) 13%,rgba(16,24,45,.04) 48%,rgba(16,24,45,.12) 100%);
+  }
+  .hero .scroll-cue{display:none}
+}
