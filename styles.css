@@ -14,3 +14,72 @@
 .context-section{background-image:linear-gradient(90deg,rgba(16,24,45,.98),rgba(16,24,45,.94)),url("https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1800&q=80");background-size:cover;background-position:center}
 @media(max-width:900px){.hero-photo{right:-10px;width:62%;height:510px;top:45px}}
 @media(max-width:700px){.hero-photo{top:355px;right:-8px;width:calc(100% + 16px);height:405px;border-radius:20px;opacity:.94}.hero-photo:after{background:linear-gradient(180deg,var(--paper) 0%,rgba(247,248,246,.3) 24%,rgba(16,24,45,.08) 100%)}.hero-visual{margin-top:0}.audience-graphic.audience-photo{min-height:270px}.context-section{background-position:60% center}}
+
+
+/* === Actualización visual: Glassmorphism + Funnel Display === */
+:root{
+  --font:'Funnel Display',sans-serif;
+  --display:'Funnel Display',sans-serif;
+}
+body{font-family:var(--font);font-size:16px}
+.main-nav{font-size:15px}
+.hero-lead{font-size:18px;line-height:1.72}
+.eyebrow{font-size:11px;letter-spacing:1.7px}
+.button{font-size:15px}
+.text-link{font-size:14px}
+.hero-note{font-size:13px}
+.strip-message{font-size:18px}
+.section-heading p,.context-copy p,.audience-copy p,.access-inner p,.help-copy p{font-size:16px;line-height:1.75}
+.feature-card p{font-size:14px;line-height:1.72}
+.feature-card h3{font-size:21px}
+.card-index,.dash-kicker,.muted-label{font-size:10px}
+.benefit-item h3{font-size:18px}
+.benefit-item p{font-size:14px;line-height:1.65}
+.audience-tags span{font-size:12px}
+.help-card h3{font-size:17px}
+.help-card p{font-size:14px;line-height:1.6}
+.footer-top p,.back-top{font-size:13px}
+.footer-bottom{font-size:11px}
+
+/* Vidrio esmerilado: transparencia moderada y desenfoque del fondo */
+.feature-card,
+.help-card,
+.audience-card,
+.dashboard-card,
+.floating-chip{
+  background:rgba(255,255,255,.52);
+  -webkit-backdrop-filter:blur(14px) saturate(145%);
+  backdrop-filter:blur(14px) saturate(145%);
+  border:1px solid rgba(255,255,255,.58);
+  box-shadow:0 18px 48px rgba(16,24,45,.09),inset 0 1px 0 rgba(255,255,255,.55);
+}
+.feature-card:hover{background:rgba(255,255,255,.66)}
+.feature-dark{
+  background:rgba(16,24,45,.68);
+  -webkit-backdrop-filter:blur(16px) saturate(135%);
+  backdrop-filter:blur(16px) saturate(135%);
+  border:1px solid rgba(255,255,255,.14);
+}
+.dashboard-card{background:rgba(255,255,255,.68);backdrop-filter:blur(18px) saturate(150%)}
+.floating-chip{background:rgba(255,255,255,.58);backdrop-filter:blur(12px) saturate(145%)}
+.help-card{background:rgba(255,255,255,.56)}
+.audience-card{background:rgba(255,255,255,.58)}
+.benefit-item{background:rgba(255,255,255,.035);backdrop-filter:blur(8px)}
+.hero-photo img,.audience-photo img{filter:saturate(.98) contrast(1.02)}
+.hero-photo:after{background:linear-gradient(90deg,var(--paper) 0%,rgba(247,248,246,.58) 17%,rgba(16,24,45,.02) 65%,rgba(16,24,45,.12) 100%),linear-gradient(0deg,rgba(16,24,45,.16),transparent 45%)}
+.context-section{background-image:linear-gradient(90deg,rgba(16,24,45,.91),rgba(16,24,45,.84)),url("https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1800&q=85")}
+@media(max-width:700px){
+  body{font-size:16px}
+  .hero-lead{font-size:17px}
+  .section-heading p,.context-copy p,.audience-copy p,.access-inner p,.help-copy p{font-size:15px}
+  .feature-card p{font-size:14px}
+  .feature-card h3{font-size:19px}
+  .benefit-item p,.help-card p{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .feature-card,.help-card,.audience-card,.dashboard-card{transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+  .feature-card:hover,.help-card:hover{transform:translateY(-4px)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .feature-card,.help-card,.audience-card,.dashboard-card,.floating-chip{background:rgba(255,255,255,.9)}
+}
