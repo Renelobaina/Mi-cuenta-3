@@ -83,3 +83,13 @@ body{font-family:var(--font);font-size:16px}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .feature-card,.help-card,.audience-card,.dashboard-card,.floating-chip{background:rgba(255,255,255,.9)}
 }
+
+
+/* Ajustes de jerarquía para la portada institucional */
+.hero-title-brand{display:inline-block;color:var(--navy);font-weight:800;letter-spacing:-2.8px}
+.context-copy h2{max-width:620px}
+.benefit-number{min-width:48px;font-size:14px!important;letter-spacing:-.3px}
+.benefit-item{grid-template-columns:54px 1fr 25px}
+.benefit-item h3{font-size:17px}
+.benefit-item p{font-size:13px;line-height:1.65}
+@media(max-width:700px){.hero-title-brand{letter-spacing:-2px}.benefit-item{grid-template-columns:48px 1fr 20px;gap:12px}.benefit-item h3{font-size:16px}.benefit-item p{font-size:12px}}
