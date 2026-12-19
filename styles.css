@@ -428,3 +428,26 @@ body{background:#e9eeeb}
   .features-section:before{background-attachment:scroll}
   .context-section{background-attachment:scroll}
 }
+
+
+/* Corrección del espacio blanco lateral y desbordamiento en teléfonos */
+@media(max-width:700px){
+  html,body{width:100%;max-width:100%;overflow-x:clip}
+  .page-glow{display:none}
+  .hero{max-width:100%;min-width:0}
+  .hero-photo{left:0;right:0;width:100%;max-width:100%;box-sizing:border-box}
+  .hero-visual{width:100%;max-width:100%;min-width:0;transform:none}
+  .visual-orbit{width:min(100%,400px);max-width:100%;height:auto}
+  .orbit-two{width:min(100%,330px)}
+  .dashboard-card{width:min(390px,calc(100% - 34px));max-width:100%;min-width:0}
+  .chip-top{right:4px}
+  .chip-bottom{left:4px}
+}
+@media(max-width:390px){
+  .hero-photo{left:0;right:0;width:100%}
+  .hero-visual{width:100%;max-width:100%}
+  .visual-orbit{width:100%;max-width:100%}
+  .dashboard-card{width:calc(100% - 28px)}
+  .chip-top{right:2px}
+  .chip-bottom{left:2px}
+}
