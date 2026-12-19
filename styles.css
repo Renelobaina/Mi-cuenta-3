@@ -490,3 +490,89 @@ body{background:#e9eeeb}
   .chip-top{right:2px}
   .chip-bottom{left:2px}
 }
+
+
+/* Corrección final: secciones a ancho completo y fotografías contenidas */
+@media(max-width:700px){
+  .hero,
+  .features-section,
+  .audience-section,
+  .help-section{
+    width:100%;
+    max-width:100%;
+    margin-inline:0;
+    box-sizing:border-box;
+  }
+  .hero{
+    padding-left:20px;
+    padding-right:20px;
+  }
+  .hero-photo{
+    position:relative;
+    left:auto;
+    right:auto;
+    width:calc(100% + 40px);
+    max-width:none;
+    height:clamp(230px,68vw,340px);
+    margin-left:-20px;
+    margin-right:-20px;
+    overflow:hidden;
+    border-radius:0;
+  }
+  .hero-photo img,
+  .audience-photo img{
+    display:block;
+    width:100%;
+    height:100%;
+    max-width:none;
+    object-fit:cover;
+    object-position:center;
+  }
+  .audience-section{
+    padding-left:20px;
+    padding-right:20px;
+  }
+  .audience-card,
+  .audience-graphic,
+  .audience-photo{
+    min-width:0;
+    max-width:100%;
+    overflow:hidden;
+  }
+  .audience-graphic.audience-photo{
+    height:clamp(230px,65vw,330px);
+    min-height:0;
+  }
+  .features-section,
+  .help-section{
+    padding-left:20px;
+    padding-right:20px;
+  }
+  .feature-grid,
+  .feature-card,
+  .context-layout,
+  .benefit-stack,
+  .help-card{
+    min-width:0;
+    max-width:100%;
+  }
+  .feature-card img,
+  .help-card img{
+    display:block;
+    max-width:100%;
+    height:auto;
+  }
+}
+@media(min-width:701px){
+  .hero,.features-section,.audience-section,.help-section{
+    max-width:100%;
+  }
+  .hero-photo,.audience-photo{
+    overflow:hidden;
+  }
+  .hero-photo img,.audience-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+}
