@@ -1,0 +1,26 @@
+MI CUENTA WEB — REDISEÑO RESPONSIVE V1
+
+Esta carpeta contiene una versión alternativa e independiente del sitio público.
+No reemplaza los archivos originales del repositorio ni modifica la rama main.
+
+Archivos:
+- index.html
+- styles.css
+- script.js
+
+Qué cambia:
+- Jerarquía visual y proporciones refinadas para escritorio.
+- Adaptación específica para móvil y pantallas pequeñas.
+- Tarjetas, panel ilustrativo y bloques con microinteracciones.
+- Menú móvil con cierre por selección, clic exterior y tecla Escape.
+- Respeto a prefers-reduced-motion.
+
+Qué se conserva:
+- Todo el contenido textual de la página original.
+- Identidad cromática, tipografías y enlaces existentes.
+- Las imágenes remotas ya utilizadas por el sitio.
+
+Para probarla:
+1. Descarga el ZIP de esta rama desde GitHub.
+2. Abre la carpeta rediseno-responsive-v1.
+3. Publica el contenido de esa carpeta en un proyecto de prueba de Cloudflare Pages, no sobre producción.
