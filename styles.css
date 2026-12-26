@@ -37,3 +37,153 @@
   .chip-top{right:2px}
   .chip-bottom{left:2px}
 }
+
+
+/* =========================================================
+   MI CUENTA WEB — REDISEÑO RESPONSIVE V1
+   Capa visual independiente: conserva contenido y estructura.
+   ========================================================= */
+:root{
+  --green:#087f68;
+  --green-bright:#18a985;
+  --navy:#10182d;
+  --paper:#f7f9f7;
+  --ink:#172238;
+  --muted:#687487;
+  --soft-shadow:0 22px 60px rgba(16,24,45,.09);
+  --card-radius:20px;
+}
+html{scroll-padding-top:96px}
+body{background:var(--paper);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(8,127,104,.18);color:var(--navy)}
+.site-header{height:88px}
+.brand{font-size:22px}
+.brand-mark{box-shadow:0 7px 18px rgba(16,24,45,.16)}
+.main-nav a{transition:color .22s ease,background .22s ease,transform .22s ease}
+.hero{min-height:700px;padding-top:36px;padding-bottom:96px;gap:36px}
+.hero-copy{max-width:560px}
+.hero h1{max-width:570px;font-size:clamp(48px,5.25vw,72px);line-height:1.045;letter-spacing:-3.4px}
+.hero-lead{max-width:480px;font-size:17px;line-height:1.85}
+.hero-photo{right:-4%;top:22px;width:62%;height:590px;border-radius:30px;box-shadow:0 30px 90px rgba(16,24,45,.16)}
+.hero-photo:after{background:linear-gradient(90deg,var(--paper) 0%,rgba(247,249,247,.76) 18%,rgba(16,24,45,.02) 67%,rgba(16,24,45,.2) 100%),linear-gradient(0deg,rgba(16,24,45,.24),transparent 48%)}
+.hero-visual{min-height:550px;transform:translateY(8px)}
+.dashboard-card{width:min(430px,92%);padding:26px;border-radius:22px;box-shadow:0 34px 90px rgba(16,24,45,.2);transform:rotate(-1.5deg);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.hero-visual:hover .dashboard-card{transform:rotate(0) translateY(-5px);box-shadow:0 42px 100px rgba(16,24,45,.24)}
+.floating-chip{border-radius:13px;padding:13px 16px;box-shadow:0 16px 38px rgba(16,24,45,.14);animation:chip-float 5s ease-in-out infinite}
+.chip-bottom{animation-delay:-2.5s}
+@keyframes chip-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+.intro-strip{background:#edf3ef}
+.strip-inner{min-height:92px}
+.strip-message{font-size:17px}
+.features-section{padding-top:132px;padding-bottom:136px}
+.section-heading{max-width:680px;margin-bottom:58px}
+.section-heading h2,.context-copy h2,.audience-copy h2,.access-inner h2{letter-spacing:-2.6px}
+.feature-grid{gap:19px}
+.feature-card{min-height:282px;padding:28px;border-radius:var(--card-radius);box-shadow:0 5px 22px rgba(16,24,45,.025);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.feature-card:hover{transform:translateY(-8px);box-shadow:0 24px 55px rgba(16,24,45,.1);border-color:rgba(8,127,104,.24)}
+.feature-icon{width:44px;height:44px;border-radius:13px;box-shadow:inset 0 0 0 1px rgba(8,127,104,.05)}
+.feature-card h3{font-size:20px;letter-spacing:-.8px}
+.feature-card p{font-size:12.5px;line-height:1.8}
+.feature-dark{background:linear-gradient(145deg,#10182d,#1a2944);box-shadow:0 16px 36px rgba(16,24,45,.12)}
+.context-section{padding:128px 0;background-image:linear-gradient(90deg,rgba(16,24,45,.97),rgba(16,24,45,.9)),url("https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1800&q=80")}
+.context-section:before{width:780px;height:780px;right:-260px;top:-320px;box-shadow:0 0 0 85px rgba(130,190,165,.025),0 0 0 170px rgba(130,190,165,.018),0 0 0 255px rgba(130,190,165,.012)}
+.context-layout{gap:100px}
+.benefit-stack{border-top-color:rgba(255,255,255,.18)}
+.benefit-item{padding:26px 0;border-bottom-color:rgba(255,255,255,.16);transition:padding .25s}
+.benefit-item:hover{padding-left:8px}
+.benefit-number{font-size:11px}
+.benefit-item h3{font-size:17px}
+.benefit-item p{font-size:12px}
+.audience-section{padding-top:130px;padding-bottom:130px}
+.audience-card{border-radius:22px;box-shadow:var(--soft-shadow);grid-template-columns:1fr 1fr}
+.audience-graphic.audience-photo{min-height:430px}
+.audience-photo img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.audience-card:hover .audience-photo img{transform:scale(1.045)}
+.audience-copy{padding:64px}
+.audience-copy h2{font-size:clamp(36px,4vw,48px)}
+.audience-tags span{transition:background .2s,color .2s,border-color .2s}
+.audience-tags span:hover{background:#e1f3eb;color:var(--green);border-color:#c8e7d9}
+.access-section{padding:112px 0;background:linear-gradient(115deg,#e8f2ec,#f0f5f1 58%,#e2efe8)}
+.access-inner h2{font-size:clamp(40px,4.5vw,58px)}
+.access-orb{width:500px;height:500px;right:3%;top:-180px;box-shadow:0 0 0 70px rgba(8,127,104,.035),0 0 0 140px rgba(8,127,104,.025),0 0 0 210px rgba(8,127,104,.015)}
+.help-section{padding-top:120px;padding-bottom:120px;gap:100px}
+.help-card{border-radius:17px;padding:28px;box-shadow:0 18px 48px rgba(16,24,45,.07);transition:transform .3s,box-shadow .3s}
+.help-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(16,24,45,.11)}
+.site-footer{background:linear-gradient(120deg,#0c1427,#111e35)}
+.footer-top{padding-top:38px;padding-bottom:32px}
+.footer-bottom{padding-top:20px;padding-bottom:24px}
+.button{border-radius:11px;box-shadow:0 8px 20px rgba(8,127,104,.08)}
+.button-primary:hover{box-shadow:0 15px 30px rgba(8,127,104,.22)}
+.reveal{will-change:opacity,transform}
+@media(max-width:1000px){
+  .section-shell{width:min(1160px,calc(100% - 48px))}
+  .hero{gap:12px;min-height:650px}
+  .hero h1{font-size:clamp(44px,5.5vw,60px)}
+  .hero-photo{width:60%;height:540px}
+  .hero-visual{transform:scale(.94)}
+  .context-layout{gap:55px}
+  .audience-copy{padding:42px}
+}
+@media(max-width:700px){
+  .section-shell{width:min(100% - 36px,520px)}
+  .site-header{width:calc(100% - 36px);height:72px}
+  .hero{padding-top:38px;padding-bottom:54px;gap:8px;min-height:0}
+  .hero h1{font-size:clamp(42px,11.4vw,56px);line-height:1.07;letter-spacing:-2.7px}
+  .hero-lead{font-size:15px;line-height:1.75;max-width:100%}
+  .hero-photo{top:340px;left:0;right:0;width:100%;height:350px;border-radius:22px;opacity:.9}
+  .hero-photo:after{background:linear-gradient(180deg,var(--paper) 0%,rgba(247,249,247,.2) 25%,rgba(16,24,45,.08) 100%)}
+  .hero-visual{min-height:405px;margin-top:0;transform:none}
+  .dashboard-card{width:min(390px,calc(100% - 38px));padding:19px;border-radius:18px}
+  .orbit-one{width:min(100%,390px)}
+  .orbit-two{width:min(84%,330px)}
+  .chip-top{top:38px;right:0}
+  .chip-bottom{bottom:28px;left:0}
+  .floating-chip{font-size:9px;padding:10px 12px}
+  .strip-inner{min-height:82px}
+  .strip-message{font-size:13px}
+  .features-section{padding-top:82px;padding-bottom:84px}
+  .section-heading{margin-bottom:32px}
+  .section-heading h2,.context-copy h2,.access-inner h2{font-size:clamp(34px,9vw,42px);letter-spacing:-1.9px}
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .feature-card{min-height:260px;padding:17px;border-radius:15px}
+  .feature-card h3{font-size:16px;line-height:1.25}
+  .feature-card p{font-size:11px;line-height:1.65}
+  .card-index{font-size:8px;letter-spacing:1px}
+  .feature-icon{width:37px;height:37px;margin-bottom:15px}
+  .context-section{padding:78px 0;background-position:58% center}
+  .context-layout{grid-template-columns:1fr;gap:38px}
+  .context-copy p{font-size:12px;line-height:1.85}
+  .benefit-item{padding:19px 0;grid-template-columns:30px 1fr 22px;gap:12px}
+  .audience-section{padding-top:78px;padding-bottom:78px}
+  .audience-card{grid-template-columns:1fr;border-radius:18px}
+  .audience-graphic.audience-photo{min-height:270px}
+  .audience-copy{padding:30px 24px 32px}
+  .audience-copy h2{font-size:35px;letter-spacing:-1.8px}
+  .audience-copy p{font-size:12px}
+  .access-section{padding:76px 0}
+  .access-inner h2{max-width:100%}
+  .access-inner p{font-size:12px}
+  .access-orb{width:300px;height:300px;right:-210px;top:-85px}
+  .help-section{padding-top:78px;padding-bottom:78px;grid-template-columns:1fr;gap:22px}
+  .help-copy h2{font-size:34px}
+  .help-card{padding:20px}
+  .footer-top{padding-top:28px;padding-bottom:24px}
+  .footer-bottom{font-size:9px}
+}
+@media(max-width:390px){
+  .section-shell{width:calc(100% - 30px)}
+  .hero h1{font-size:41px}
+  .hero-actions{gap:13px}
+  .hero-actions .button{padding:14px 16px}
+  .hero-visual{min-height:380px}
+  .dashboard-card{width:calc(100% - 28px);padding:16px}
+  .sales-panel{padding:14px}
+  .sales-panel strong{font-size:24px}
+  .feature-grid{grid-template-columns:1fr}
+  .feature-card{min-height:220px;padding:20px}
+  .feature-card p{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  .floating-chip{animation:none}
+  .feature-card,.benefit-item,.audience-photo img,.help-card{transition:none}
+}
